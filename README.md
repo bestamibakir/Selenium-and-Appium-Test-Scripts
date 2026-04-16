@@ -32,7 +32,6 @@ pip install -r requirements.txt
 3. Environment değişkenlerini ayarlayın:
 ```bash
 cp .env.example .env
-# .env dosyasını düzenleyip kendi bilgilerinizi girin
 ```
 
 ## 🚀 Kullanım
@@ -59,7 +58,6 @@ python appium_main.py
 
 ## 📝 Notlar
 
-- `.env` dosyası hassas bilgiler içerdiği için GitHub'a yüklenmez
 - Testleri çalıştırmadan önce emülatörün açık olduğundan emin olun
 - Appium testleri için Appium server'ın çalışıyor olması gerekir
 
